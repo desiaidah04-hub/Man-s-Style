@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Kategori | MEN'S STYLE</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/produk.css" />
+    <link rel="stylesheet" href="css/kategori.css" />
+  </head>
+
+  <body>
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+      <div class="logo">MEN'S STYLE</div>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="produk.html">Produk</a>
+        <a href="kategori.html" class="active">Kategori</a>
+        <a href="promo.html">Promo</a>
+        <a href="tentang.html">Tentang</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+
+          <input type="text" id="search" placeholder="Cari produk..." />
+        </div>
+
+        <button id="darkMode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <a href="wishlist.html">
+          <i class="fa-regular fa-heart"></i>
+        </a>
+
+        <a href="keranjang.html" class="cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="cartCount">0</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+      <div class="overlay">
+        <div class="hero-text">
+          <h4>JELAJAHI KOLEKSI</h4>
+
+          <h1>Kategori Produk</h1>
+
+          <p>
+            Temukan berbagai kategori fashion pria mulai dari kaos, kemeja,
+            hoodie, jaket, celana, hingga sepatu.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KATEGORI ================= -->
+
+    <section class="produk">
+      <div class="title">
+        <h2>Semua Kategori</h2>
+
+        <p>Klik salah satu kategori untuk melihat produknya.</p>
+      </div>
+
+      <div class="kategori-grid">
+        <a href="produk.html?kategori=Kaos" class="kategori-card">
+          <img src="images/kaos-basic-putih.jpg" alt="Kaos" />
+          <div class="kategori-overlay">
+            <h3>Kaos</h3>
+          </div>
+        </a>
+
+        <a href="produk.html?kategori=Kemeja" class="kategori-card">
+          <img src="images/kemeja-oxford.jpg" alt="Kemeja" />
+          <div class="kategori-overlay">
+            <h3>Kemeja</h3>
+          </div>
+        </a>
+
+        <a href="produk.html?kategori=Hoodie" class="kategori-card">
+          <img src="images/hoodie-oversize.jpg" alt="Hoodie" />
+          <div class="kategori-overlay">
+            <h3>Hoodie</h3>
+          </div>
+        </a>
+
+        <a href="produk.html?kategori=Jaket" class="kategori-card">
+          <img src="images/jaket-denim.jpg" alt="Jaket" />
+          <div class="kategori-overlay">
+            <h3>Jaket</h3>
+          </div>
+        </a>
+
+        <a href="produk.html?kategori=Celana" class="kategori-card">
+          <img src="images/celana-chino.jpg" alt="Celana" />
+          <div class="kategori-overlay">
+            <h3>Celana</h3>
+          </div>
+        </a>
+
+        <a href="produk.html?kategori=Sepatu" class="kategori-card">
+          <img src="images/sepatu-casual.jpg" alt="Sepatu" />
+          <div class="kategori-overlay">
+            <h3>Sepatu</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section class="newsletter">
+      <h2>Dapatkan Promo Terbaru</h2>
+
+      <p>
+        Masukkan email Anda untuk mendapatkan informasi promo dan produk
+        terbaru.
+      </p>
+
+      <form>
+        <input type="email" placeholder="Masukkan Email" />
+
+        <button>Subscribe</button>
+      </form>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>MEN'S STYLE STORE</h3>
+          <p>
+            Toko fashion pria modern yang menyediakan kaos, hoodie, jaket,
+            kemeja, celana, dan sepatu dengan kualitas premium.
+          </p>
+        </div>
+
+        <div class="footer-box">
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="produk.html">Produk</a></li>
+            <li><a href="kategori.html">Kategori</a></li>
+            <li><a href="keranjang.html">Keranjang</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-box">
+          <h3>Layanan</h3>
+          <ul>
+            <li><a href="#">Cara Belanja</a></li>
+            <li><a href="#">Pengiriman</a></li>
+            <li><a href="#">Pengembalian</a></li>
+            <li><a href="#">Syarat & Ketentuan</a></li>
+            <li><a href="#">Kebijakan Privasi</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-box">
+          <h3>Hubungi Kami</h3>
+
+          <p>📍 Indonesia</p>
+          <p>📞 +62 812-3456-7890</p>
+          <p>✉️ info@mensstyle.com</p>
+
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i> men'syle24</a>
+
+            <a href="#"><i class="fab fa-instagram"></i> _12allman</a>
+
+            <a href="#"><i class="fab fa-tiktok"></i> 04🙎style</a>
+
+            <a href="#"><i class="fab fa-whatsapp"></i> +62 812-3456-7890</a>
+          </div>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="payment">
+        <h4>Metode Pembayaran</h4>
+
+        <div class="payment-icons">
+          <span>💳 Visa</span>
+
+          <span>💳 Mastercard</span>
+
+          <span>🏦 BCA</span>
+
+          <span>🏦 BRI</span>
+
+          <span>🏦 Mandiri</span>
+
+          <span>📱 QRIS</span>
+        </div>
+      </div>
+
+      <div class="copyright">
+        © 2026 MEN'S STYLE STORE. All Rights Reserved.
+      </div>
+    </footer>
+
+    <button id="backToTop">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="js/kategori.js"></script>
+  </body>
+</html>

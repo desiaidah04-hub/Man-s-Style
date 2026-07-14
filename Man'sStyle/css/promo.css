@@ -1,0 +1,106 @@
+/* ===================================================
+   HALAMAN PROMO
+=================================================== */
+
+.hero {
+  background: url("../images/promo-banner.jpg") center/cover no-repeat;
+}
+
+.promo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.promo-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  transition: 0.3s;
+  position: relative;
+}
+
+.promo-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.promo-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: #e0453c;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 50px;
+  z-index: 2;
+}
+
+.promo-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.promo-info {
+  padding: 18px;
+}
+
+.promo-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.promo-price {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.promo-harga-asli {
+  color: #999;
+  text-decoration: line-through;
+  font-size: 14px;
+}
+
+.promo-harga-diskon {
+  color: #c59d5f;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.promo-info a {
+  display: block;
+  text-align: center;
+  background: #111;
+  color: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.promo-info a:hover {
+  background: #c59d5f;
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+  .promo-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .promo-grid {
+    grid-template-columns: 1fr;
+  }
+}
